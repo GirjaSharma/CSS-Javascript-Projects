@@ -1,0 +1,93 @@
+
+html {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: sans-serif;
+    color: #0a0a23;
+    display: block;
+    margin: 8px;
+    
+  }
+  table{
+    border-collapse: collapse;
+     border-spacing: 2px;
+  }
+  
+  tr[class="read"]{
+  /* background: #0be666; */
+  background-image: linear-gradient(0deg, rgba(11, 230, 102, 1) 21%, rgba(242, 242, 242, 1) 100%);
+  }
+  tr[class="to-read"]{
+  background-image: linear-gradient(0deg, rgba(224, 224, 224, 1) 50%, rgba(242, 242, 242, 1) 100%);
+  } 
+  tr[class="in-progress"]{
+  background-image: linear-gradient(0deg, rgba(255, 240, 153, 1) 50%, rgba(242, 242, 242, 1) 100%);
+  }
+  
+  thead tr{
+  background-image: linear-gradient(hsl(197, 92%, 77%, 0.60), hsl(197, 92%, 50%, 0.60));
+  }
+  /* linear-gradient(0deg, rgba(126, 200, 222, 1) 55%, rgba(242, 242, 242, 1) 100%); */
+  
+  span{
+    display:inline-block;
+  }
+  
+  
+  
+  tr[class="to-read"] span[class="status"] {
+  background-image: linear-gradient(to right, red); /* Example gradient */
+      border-radius: 20px; /* This makes the corners rounded */
+      border: none;
+      padding: 3px 12px 3px 12px;
+      width: 82px;
+      text-align: center;
+  }
+  
+  
+  tr[class="read"] span[class="status"]{
+  background-image: linear-gradient(to right, rgba(11, 230, 102, 1)); /* Example gradient */
+      border-radius: 20px; /* This makes the corners rounded */
+      border: 1px solid #02CF1A;
+      padding: 3px 12px 3px 12px;
+      width: 82px;
+      text-align: center;
+  }
+  
+  
+  tr[class="in-progress"] span[class="status"]{
+  background-image: linear-gradient(to right, #FCE860); /* Example gradient */
+      border-radius: 20px; /* This makes the corners rounded */
+      border: 1px solid #E6D56C;
+      padding: 3px 12px 3px 12px;
+      width: 82px;
+      text-align: center;
+  }
+  
+  span[class="status"], span[class^="rate"] {
+  height: auto;
+  width: auto;
+  padding:5px;
+  
+  }
+  
+  span[class^="rate"] > span{
+  border: 1px solid darkgrey;
+  border-radius: 50%;
+  margin: auto;
+  height: 15px;
+  width: 15px;
+  background-color: white;
+  }
+  
+  span[class~="one"] > :first-child{
+    background-image: linear-gradient(to right, gold 70%, lightgray)
+  }
+  span[class~="two"] > :nth-child(-n+2){
+    background-image: linear-gradient(to right, gold 70%, lightgray)
+  }
+  span[class~="three"] > span{
+    background-image: linear-gradient(to right, gold 70%, lightgray)
+  }
